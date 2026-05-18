@@ -1,0 +1,45 @@
+{
+	"name": "health-tracker",
+	"version": "1.0.0",
+	"description": "A health tracking web application for CMP-5012B Software Engineering",
+	"main": "server/index.js",
+	"scripts": {
+		"start": "node ./bin/www",
+		"dev": "nodemon server/index.js",
+		"test": "jest --runInBand --forceExit",
+		"web-test": "nodemon ./bin/www"
+	},
+	"jest": {
+		"testEnvironment": "node",
+		"testMatch": [
+			"**/tests/**/*.test.js"
+		],
+		"verbose": true
+	},
+	"keywords": [
+		"health",
+		"tracker",
+		"fitness",
+		"nodejs"
+	],
+	"author": "Group 203",
+	"license": "ISC",
+	"dependencies": {
+		"bcrypt": "^6.0.0",
+		"chart.js": "^4.5.1",
+		"chartjs-plugin-stacked100": "^1.7.1",
+		"connect-pg-simple": "^9.0.1",
+		"cookie-parser": "^1.4.7",
+		"dotenv": "^16.6.1",
+		"express": "^4.18.2",
+		"express-session": "^1.19.0",
+		"morgan": "^1.10.1",
+		"pg": "^8.11.3",
+		"pug": "^3.0.2"
+	},
+	"devDependencies": {
+		"jest": "^29.7.0",
+		"nodemon": "^3.0.3",
+		"supertest": "^6.3.4"
+	}
+}

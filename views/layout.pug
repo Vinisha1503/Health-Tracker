@@ -1,0 +1,47 @@
+//- --------------------------------------------------------
+//- layout.pug - Base Template for Public Pages
+//- --------------------------------------------------------
+//- This is the main public layout template
+//- It is used by pages such as:
+//- - Home / Landing page
+//- - Login page
+//- - Register page
+//- Dashboard pages should NOT use this layout
+//- Dashboard pages should extend dashboard-layout.pug instead
+//- --------------------------------------------------------
+
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= pageTitle || 'Health Tracker'
+    block stylesheets
+      link(rel='stylesheet', href='/stylesheets/style.css')
+    block scripts
+
+  body.public-page
+
+    //- --------------------------------------------------------
+    //- HEADER SECTION — Public navigation bar
+    //- --------------------------------------------------------
+    //- This header appears on public pages only
+    //- It contains the app name and links to login/register
+    header.app-header
+      .header-brand
+        span.logo-mark-sm(aria-hidden='true') HT
+        span.header-app-name Health Tracker
+
+      //- Public navigation links
+      nav.header-nav(aria-label='Public navigation')
+        a.nav-btn(href='/') Home
+        a.nav-btn(href='/login') Login
+        a.nav-btn(href='/register') Register
+
+    //- --------------------------------------------------------
+    //- MAIN CONTENT AREA — Where public page content goes
+    //- --------------------------------------------------------
+    //- Each page that extends this layout puts its content here
+    //- This is defined by "block content" in child templates
+    main.public-main
+      block content

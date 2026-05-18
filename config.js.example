@@ -1,0 +1,11 @@
+const config = {
+    development: {
+      host: "cmpstudb-01.cmp.uea.ac.uk",
+      user: "",
+      password: "",
+      database: "",
+      port: 5432
+    }
+  };
+  
+  module.exports = config;
